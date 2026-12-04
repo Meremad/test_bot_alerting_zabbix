@@ -1,0 +1,6 @@
+.env
+.git
+__pycache__
+*.tar
+*.zip
+postgres-data
